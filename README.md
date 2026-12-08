@@ -263,6 +263,7 @@
 | [0202-happy-number](https://github.com/Raman-8888/daily_dsa/tree/main/0202-happy-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Raman-8888/daily_html/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/Raman-8888/daily_html/tree/master/0368-largest-divisible-subset) |
+| [0507-perfect-number](https://github.com/Raman-8888/daily_dsa/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Raman-8888/daily_dsa/tree/main/0509-fibonacci-number/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Raman-8888/daily_dsa/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Raman-8888/daily_html/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
